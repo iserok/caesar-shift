@@ -1,7 +1,11 @@
 # caesar-shift
 
-A TypeScript CLI for Caesar shifts with alphabet detection.
+A small TypeScript CLI for Caesar shifts. It detects Latin, Cyrillic, or Greek letters, leaves punctuation and digits alone, and can encode or decode in one step.
+
+The tool uses only Node built-ins and erasable TypeScript syntax. Run it with Node 22 or newer.
 
 ```sh
-node --experimental-strip-types src/cli.ts "Hello" --shift 3
+node --experimental-strip-types src/cli.ts "Hello, World!" --shift 3
 ```
+
+Output: `Khoor, Zruog!`
